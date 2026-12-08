@@ -1,0 +1,6 @@
+{
+  "name": "modular-project-habits",
+  "displayName": "Modular Project & Approval Habits",
+  "version": "1.0.0",
+  "description": "固化用户的项目开发习惯：所有项目按功能拆成互不干涉的独立小文件夹、前后端运维分离、每模块独立迭代，且重大改动必须先由用户拍板再动手。"
+}
